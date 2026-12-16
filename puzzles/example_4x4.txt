@@ -1,0 +1,13 @@
+# The 16* cage is the example from Section 5 of the literature review.
+4
+A A B B
+A C C D
+E F F D
+E G G G
+A 16 *
+B 2 -
+C 7 +
+D 4 /
+E 2 -
+F 6 *
+G 7 +
