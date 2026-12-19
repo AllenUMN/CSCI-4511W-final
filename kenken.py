@@ -3,7 +3,37 @@ from math import prod
 
 
 def load(path):
-    return
+    # file: n, then n rows of cage labels, then one "label target op" line per cage
+    lines = []
+    with open(path) as f:
+        for line in f:
+            line = line.strip()
+            if line and not line.startswith("#"):
+                lines.append(line.split())
+
+    n = int(lines[0][0])
+    cells = {}
+    for r in range(n):
+        if len(lines[1 + r]) != n:
+            raise ValueError(path + ": row " + str(r) + " does not have " + str(n) + " cells")
+        for c in range(n):
+            label = lines[1 + r][c]
+            if label not in cells:
+                cells[label] = []
+            cells[label].append((r, c))
+
+    cages = []
+    seen = set()
+    for label, target, op in lines[1 + n:]:
+        if label not in cells or label in seen:
+            raise ValueError(path + ": target line for unknown or repeated cage " + label)
+        if op not in ("+", "-", "*", "/", "="):
+            raise ValueError(path + ": unknown operation " + op)
+        seen.add(label)
+        cages.append({"cells": cells[label], "target": int(target), "op": op})
+    if len(cages) != len(cells):
+        raise ValueError(path + ": every cage needs a target line")
+    return n, cages
 
 
 def hits_target(cage, values):
@@ -74,4 +104,20 @@ def make_csp(n, cages):
 
 
 def is_solved(n, cages, answer):
-    return
+    # only the cell values count; the cage variables are just a helper for the solvers
+    for i in range(n):
+        row = set()
+        col = set()
+        for j in range(n):
+            row.add(answer.get((i, j)))
+            col.add(answer.get((j, i)))
+        if row != set(range(1, n + 1)) or col != set(range(1, n + 1)):
+            return False
+
+    for cage in cages:
+        values = []
+        for cell in cage["cells"]:
+            values.append(answer[cell])
+        if not hits_target(cage, values):
+            return False
+    return True

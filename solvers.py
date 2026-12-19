@@ -25,7 +25,24 @@ class CountingCSP(CSP):
 
 
 def mrv(assignment, csp):
-    return
+    # fewest values that fit the current assignment; ties go to the first variable in order
+    best = None
+    best_count = None
+    for var in csp.variables:
+        if var in assignment:
+            continue
+        count = 0
+        for value in csp.choices(var):
+            if csp.nconflicts(var, value, assignment) == 0:
+                count += 1
+                if best_count is not None and count >= best_count:
+                    break  # can't beat best, stop counting
+        if best is None or count < best_count:
+            best = var
+            best_count = count
+            if count == 0:
+                break  # dead end, pick it now so we backtrack right away
+    return best
 
 
 def mac(csp, var, value, assignment, removals):
