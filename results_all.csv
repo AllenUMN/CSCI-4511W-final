@@ -1,0 +1,121 @@
+puzzle,n,solver,status,assignments,backtracks,checks,seconds
+4x4_1.txt,4,ac3,solved,22,0,1445,0.0065
+4x4_1.txt,4,forward checking,solved,31,4,343,0.0007
+4x4_1.txt,4,mrv,solved,26,4,1297,0.0065
+4x4_1.txt,4,plain,solved,48,26,453,0.0009
+4x4_2.txt,4,ac3,solved,24,0,882,0.0026
+4x4_2.txt,4,forward checking,solved,44,9,589,0.0006
+4x4_2.txt,4,mrv,solved,25,1,1065,0.0023
+4x4_2.txt,4,plain,solved,81,57,553,0.0013
+4x4_3.txt,4,ac3,solved,26,0,2016,0.0042
+4x4_3.txt,4,forward checking,solved,121,62,1496,0.0021
+4x4_3.txt,4,mrv,solved,110,87,5959,0.011
+4x4_3.txt,4,plain,solved,171,148,1626,0.0031
+4x4_4.txt,4,ac3,solved,24,0,1288,0.0029
+4x4_4.txt,4,forward checking,solved,35,3,413,0.0007
+4x4_4.txt,4,mrv,solved,25,1,1015,0.0021
+4x4_4.txt,4,plain,solved,30,6,226,0.0007
+4x4_5.txt,4,ac3,solved,24,0,2016,0.004
+4x4_5.txt,4,forward checking,solved,120,56,1661,0.0019
+4x4_5.txt,4,mrv,solved,84,62,4069,0.0079
+4x4_5.txt,4,plain,solved,422,400,6032,0.006
+5x5_1.txt,5,ac3,solved,36,0,4215,0.0056
+5x5_1.txt,5,forward checking,solved,368,168,7631,0.0042
+5x5_1.txt,5,mrv,solved,83,49,8084,0.0073
+5x5_1.txt,5,plain,solved,891,857,16024,0.0127
+5x5_2.txt,5,ac3,solved,53,7,6408,0.0089
+5x5_2.txt,5,forward checking,solved,1025,571,18099,0.0118
+5x5_2.txt,5,mrv,solved,71,37,7786,0.0134
+5x5_2.txt,5,plain,solved,2015,1981,44673,0.0351
+5x5_3.txt,5,ac3,solved,51,9,10480,0.0096
+5x5_3.txt,5,forward checking,solved,719,381,14509,0.0095
+5x5_3.txt,5,mrv,solved,878,845,121994,0.1561
+5x5_3.txt,5,plain,solved,3693,3660,94988,0.0999
+5x5_4.txt,5,ac3,solved,35,0,4190,0.0037
+5x5_4.txt,5,forward checking,solved,53,3,963,0.0008
+5x5_4.txt,5,mrv,solved,94,59,10575,0.0157
+5x5_4.txt,5,plain,solved,76,41,1323,0.0013
+5x5_5.txt,5,ac3,solved,39,0,4383,0.0075
+5x5_5.txt,5,forward checking,solved,283,128,5736,0.0054
+5x5_5.txt,5,mrv,solved,63,28,6377,0.0056
+5x5_5.txt,5,plain,solved,3211,3176,82177,0.0616
+6x6_1.txt,6,ac3,solved,74,11,14924,0.0131
+6x6_1.txt,6,forward checking,solved,7971,3996,214292,0.1074
+6x6_1.txt,6,mrv,solved,369,320,74824,0.0595
+6x6_1.txt,6,plain,solved,36425,36376,1415653,0.9641
+6x6_2.txt,6,ac3,solved,50,0,8171,0.0118
+6x6_2.txt,6,forward checking,solved,4187,2047,112099,0.0794
+6x6_2.txt,6,mrv,solved,55,6,11619,0.0196
+6x6_2.txt,6,plain,solved,21516,21467,603593,0.3935
+6x6_3.txt,6,ac3,solved,93,31,20479,0.0158
+6x6_3.txt,6,forward checking,solved,1318,703,31355,0.0182
+6x6_3.txt,6,mrv,solved,896,847,222839,0.1481
+6x6_3.txt,6,plain,solved,22754,22705,1989398,1.1392
+6x6_4.txt,6,ac3,solved,68,3,20207,0.0155
+6x6_4.txt,6,forward checking,solved,12286,6216,368850,0.1458
+6x6_4.txt,6,mrv,solved,263,211,63879,0.0642
+6x6_4.txt,6,plain,solved,21638,21586,733137,0.526
+6x6_5.txt,6,ac3,solved,50,0,7421,0.0067
+6x6_5.txt,6,forward checking,solved,32343,16798,834277,0.3735
+6x6_5.txt,6,mrv,solved,87,37,19608,0.0169
+6x6_5.txt,6,plain,solved,135712,135662,6234632,3.8704
+7x7_1.txt,7,ac3,solved,77,0,15617,0.0123
+7x7_1.txt,7,forward checking,solved,3370,1449,142115,0.0544
+7x7_1.txt,7,mrv,solved,1292,1222,353867,0.3186
+7x7_1.txt,7,plain,solved,157421,157351,7933923,4.7074
+7x7_2.txt,7,ac3,solved,475,241,219851,0.1553
+7x7_2.txt,7,forward checking,solved,337854,175853,11283416,8.0384
+7x7_2.txt,7,mrv,solved,37133,37064,14873857,13.7065
+7x7_2.txt,7,plain,solved,1396309,1396240,120081866,68.4533
+7x7_3.txt,7,ac3,solved,540,232,273254,0.2064
+7x7_3.txt,7,forward checking,solved,121116,50733,4552751,1.8449
+7x7_3.txt,7,mrv,solved,1208,1140,407903,0.3726
+7x7_3.txt,7,plain,solved,1133289,1133221,32721650,24.0799
+7x7_4.txt,7,ac3,solved,169,65,78876,0.0444
+7x7_4.txt,7,forward checking,solved,8983,4695,287126,0.1213
+7x7_4.txt,7,mrv,solved,1840,1774,675920,0.5068
+7x7_4.txt,7,plain,solved,167279,167213,13156219,7.8668
+7x7_5.txt,7,ac3,solved,71,0,26792,0.0158
+7x7_5.txt,7,forward checking,solved,66991,32433,2473436,1.095
+7x7_5.txt,7,mrv,solved,1834,1766,652343,0.4558
+7x7_5.txt,7,plain,solved,110659,110591,8140355,5.0475
+8x8_1.txt,8,ac3,solved,1682,872,1602668,1.2876
+8x8_1.txt,8,forward checking,solved,1043594,420939,68640575,26.4454
+8x8_1.txt,8,mrv,solved,180245,180158,116400205,78.112
+8x8_1.txt,8,plain,TIMEOUT,,,,>300.0
+8x8_2.txt,8,ac3,solved,205,73,123910,0.0845
+8x8_2.txt,8,forward checking,solved,257616,99251,11102643,3.9548
+8x8_2.txt,8,mrv,solved,12839,12750,5386469,3.5928
+8x8_2.txt,8,plain,TIMEOUT,,,,>300.0
+8x8_3.txt,8,ac3,solved,514,288,245992,0.1525
+8x8_3.txt,8,forward checking,solved,2782042,1378858,137707687,50.8243
+8x8_3.txt,8,mrv,solved,13742,13653,9026928,5.3372
+8x8_3.txt,8,plain,solved,1154591,1154502,251074665,127.7862
+8x8_4.txt,8,ac3,solved,314,154,229724,0.1282
+8x8_4.txt,8,forward checking,solved,1984381,1057251,74457301,32.6062
+8x8_4.txt,8,mrv,solved,85402,85316,46273144,27.9369
+8x8_4.txt,8,plain,TIMEOUT,,,,>300.0
+8x8_5.txt,8,ac3,solved,504,193,297877,0.213
+8x8_5.txt,8,forward checking,solved,402530,188663,15605009,6.5933
+8x8_5.txt,8,mrv,solved,9887,9801,4922605,3.8277
+8x8_5.txt,8,plain,solved,5310208,5310122,255843257,156.0301
+9x9_1.txt,9,ac3,solved,804,365,752562,0.4349
+9x9_1.txt,9,forward checking,solved,5715746,2799928,321764676,153.8102
+9x9_1.txt,9,mrv,solved,68933,68821,55438819,39.7007
+9x9_1.txt,9,plain,TIMEOUT,,,,>300.0
+9x9_2.txt,9,ac3,solved,1179,392,1111456,0.8349
+9x9_2.txt,9,forward checking,solved,5144235,1835541,350366783,101.9331
+9x9_2.txt,9,mrv,solved,19134,19021,15556623,11.3524
+9x9_2.txt,9,plain,TIMEOUT,,,,>300.0
+9x9_3.txt,9,ac3,solved,335,146,257519,0.144
+9x9_3.txt,9,forward checking,solved,54088,17086,4072147,1.1563
+9x9_3.txt,9,mrv,solved,3421,3310,2919996,1.88
+9x9_3.txt,9,plain,TIMEOUT,,,,>300.0
+9x9_4.txt,9,ac3,solved,1083,748,563530,0.381
+9x9_4.txt,9,forward checking,solved,2356859,938430,114668175,39.8407
+9x9_4.txt,9,mrv,solved,116506,116392,73892216,49.3536
+9x9_4.txt,9,plain,TIMEOUT,,,,>300.0
+9x9_5.txt,9,ac3,solved,130,7,79316,0.0435
+9x9_5.txt,9,forward checking,solved,797110,260052,52819610,16.5062
+9x9_5.txt,9,mrv,solved,1729,1615,1442439,0.9203
+9x9_5.txt,9,plain,solved,6193089,6192975,323741331,210.1809
